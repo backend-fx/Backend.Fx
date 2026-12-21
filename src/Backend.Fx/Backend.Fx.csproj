@@ -26,7 +26,7 @@
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
     <PackageReference
       Include="Microsoft.SourceLink.GitHub"
-      Version="10.0.404"
+      Version="11.0.101"
       PrivateAssets="All"
     />
     <PackageReference Include="NodaTime" Version="3.3.7" />
